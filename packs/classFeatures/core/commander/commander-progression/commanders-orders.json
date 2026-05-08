@@ -1,0 +1,74 @@
+{
+	"name": "Commander's Orders",
+	"type": "feature",
+	"img": "icons/commodities/treasure/medal-ribbon-gold-red.webp",
+	"system": {
+		"macro": "",
+		"identifier": "",
+		"rules": [],
+		"activation": {
+			"acquireTargetsFromTemplate": false,
+			"cost": {
+				"details": "",
+				"quantity": 1,
+				"type": "none",
+				"isReaction": false
+			},
+			"duration": {
+				"details": "",
+				"quantity": 1,
+				"type": "none"
+			},
+			"effects": [],
+			"showDescription": true,
+			"targets": {
+				"count": 1,
+				"restrictions": ""
+			},
+			"template": {
+				"length": 1,
+				"radius": 1,
+				"shape": "",
+				"width": 1
+			}
+		},
+		"description": "",
+		"featureType": "class",
+		"class": "commander",
+		"group": "commander-progression",
+		"gainedAtLevel": 1,
+		"subclass": false,
+		"gainedAtLevels": [
+			1,
+			2
+		],
+		"selectionCountByLevel": {},
+		"levelUpOptions": [
+			{
+				"id": "commanders-order",
+				"label": "Choose a Commander's Order",
+				"applyAtLevels": [
+					1,
+					2
+				],
+				"rules": [],
+				"selectionGroups": [
+					"commanders-orders"
+				],
+				"selectionCount": 1
+			}
+		]
+	},
+	"effects": [],
+	"folder": "406c4e162069a4a8",
+	"flags": {},
+	"_stats": {
+		"coreVersion": "13.347",
+		"systemId": "nimble",
+		"systemVersion": "0.1.8",
+		"createdTime": 1761500000000,
+		"modifiedTime": 1761500000000,
+		"lastModifiedBy": "zvcmZ9cAKxekqF5X"
+	},
+	"_id": "Fj7LW7ErjktCtHWg"
+}
